@@ -1,6 +1,8 @@
-public class Vehicle {
-    private String brand;
-    private int year;
+public abstract class Vehicle {
+    protected String brand;
+    protected int year;
+    public abstract void startEngine();
+    public abstract void stopEngine();
 
     public Vehicle(String brand, int year){
         this.brand = brand;
