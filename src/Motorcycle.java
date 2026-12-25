@@ -1,3 +1,4 @@
+// A motorcycle: a Vehicle that may have a sidecar
 public class Motorcycle extends Vehicle {
     private boolean hasSidecar;
 
