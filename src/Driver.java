@@ -1,3 +1,4 @@
+// A driver who can be assigned to several vehicles
 public class Driver {
     private String name;
     private String licenseNumber;
