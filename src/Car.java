@@ -1,3 +1,4 @@
+// A car: a Vehicle with doors and a fuel type
 public class Car extends Vehicle {
     private int doors;
     private String fuelType;
