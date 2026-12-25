@@ -1,3 +1,4 @@
+// Abstract superclass with common data and behavior of all vehicles
 public abstract class Vehicle {
     protected String brand;
     protected int year;
@@ -15,6 +16,7 @@ public abstract class Vehicle {
         this.driver = driver;
     }
 
+    // Null check: a vehicle may have no driver
     public void displayDriver() {
         if (driver == null) {
             System.out.println("No driver assigned");
